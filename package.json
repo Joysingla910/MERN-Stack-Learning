@@ -1,0 +1,24 @@
+{
+  "name": "mern-stack",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Joysingla910/MERN-Stack-Learning#readme",
+  "bugs": {
+    "url": "https://github.com/Joysingla910/MERN-Stack-Learning/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Joysingla910/MERN-Stack-Learning.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "JAVASCRIPT_BASIC_TO_ADVANCE.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1"
+  }
+}
